@@ -31,7 +31,7 @@ de personalización de la interfaz.
 - La barra inferior ofrece accesos a ajustes, búsqueda, memorias e
   información.
 
-### Hardware
+### Hardware y conexiones
 
 | Componente | Pin ESP32 | Interfaz o función |
 | --- | ---: | --- |
