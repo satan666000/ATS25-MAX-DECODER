@@ -1,5 +1,14 @@
 # Radio KALIMAN - ATS25 Max-Decoder
 
+![Radio KALIMAN - ATS25 Max-Decoder](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Radio%20KALIMAN&fontSize=55&fontColor=00f2fe&animation=fadeIn&fontAlignY=38&desc=ATS25%20Max-Decoder%20DSP%20Firmware%20%7C%20ESP32%20%2B%20SI4735&descAlignY=60&descSize=18)
+
+[![Latest release](https://img.shields.io/github/v/release/satan666000/ATS25-MAX-DECODER?style=for-the-badge&label=latest%20release)](https://github.com/satan666000/ATS25-MAX-DECODER/releases/latest)
+[![Hardware](https://img.shields.io/badge/Hardware-ATS25%20Max--Decoder-203a43?style=for-the-badge&logo=espressif&logoColor=white)](https://github.com/satan666000/ATS25-MAX-DECODER)
+[![DSP chip](https://img.shields.io/badge/Chip-SI4735%20DSP-2c5364?style=for-the-badge)](https://github.com/satan666000/ATS25-MAX-DECODER)
+![Author](https://img.shields.io/badge/Author-KALIMAN%20%2F%20KO6EAI-ff6b6b?style=for-the-badge)
+[![License](https://img.shields.io/badge/License-not%20specified-808080?style=for-the-badge)](#licencia)
+[![Documentation checks](https://img.shields.io/github/actions/workflow/status/satan666000/ATS25-MAX-DECODER/documentation.yml?branch=main&label=docs%20CI&style=for-the-badge)](https://github.com/satan666000/ATS25-MAX-DECODER/actions/workflows/documentation.yml)
+
 Firmware personalizado para el receptor multibanda ATS25 Max-Decoder, basado
 en ESP32 y SI4735. Esta página reúne las funciones principales, el hardware,
 las descargas disponibles y el estado actual del código fuente.
@@ -148,3 +157,7 @@ the [documentation workflow](.github/workflows/documentation.yml).
 
 This repository currently has no license file. Contact the author before
 redistributing or reusing the source code.
+
+---
+
+![73 de KO6EAI / KALIMAN](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer&text=73%20de%20KO6EAI%20%2F%20KALIMAN&fontSize=24&fontColor=00f2fe&fontAlignY=65)
